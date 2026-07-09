@@ -1,0 +1,7 @@
+[project]
+name = "async-weather-intelligence"
+version = "0.1.0"
+description = "Learn asynchronous Python by building a concurrent weather intelligence application."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
